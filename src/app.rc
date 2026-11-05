@@ -1,0 +1,26 @@
+#include <windows.h>
+1 ICON "app.ico"
+1 24 "app.manifest"
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,1,0,0
+PRODUCTVERSION 1,1,0,0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904b0"
+    BEGIN
+      VALUE "CompanyName", "NeckromancerCreations"
+      VALUE "FileDescription", "LiteMixer audio control"
+      VALUE "FileVersion", "1.1.0.0"
+      VALUE "ProductName", "LiteMixer"
+      VALUE "ProductVersion", "1.1.0.0"
+      VALUE "LegalCopyright", "MIT License. RNNoise (c) Xiph.Org, BSD."
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
