@@ -1,12 +1,7 @@
 # LiteMixer
 
 A small, portable Windows audio control panel with built in AI noise reduction.
-One small exe, no installer, no admin rights, no background services.
-
-## Download
-
-Get **LiteMixer.exe** from the [latest release](https://github.com/NeckromancerCreations/LiteMixer/releases/latest),
-put it in any folder and run it. Requires Windows 10 or 11 (64 bit).
+One 450 KB exe, no installer, no admin rights, no background services.
 
 ## Features
 
@@ -81,5 +76,3 @@ zig c++ -target x86_64-windows-gnu -O2 -std=c++17 -municode -Wl,--subsystem,wind
 ## Credits
 
 Noise reduction: [RNNoise](https://github.com/xiph/rnnoise) v0.1.1 by Jean Marc Valin / Xiph.Org, BSD license (see `rnnoise/COPYING`).
-
-LiteMixer itself is released under the MIT License (see `LICENSE`).
